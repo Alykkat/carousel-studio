@@ -1,0 +1,7 @@
+node_modules/
+.env*
+*.log
+# local data and tools if CAROUSEL_STUDIO_DATA points inside the repo
+data/
+bin/
+bin.dev/
