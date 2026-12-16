@@ -10,11 +10,13 @@ Ask for my optional Instagram username and open the editor.
 Show me how to use a local video file or a YouTube link.
 ```
 
+<p align="center">
+  <img src="docs/carousel-studio-podcasts.png" width="440" alt="Carousel Studio turns podcasts and chats into carousels. Two illustrated speakers face each other on separate slides." />
+</p>
+
 Works with **T3 Code, Codex, Claude Code**, or any coding agent that can run local commands,
 read files and view images. Agents without skill support can follow the [guide](skill/SKILL.md)
 directly, using `node cli.mjs` from the repo in place of `{{CLI}}`.
-
-![Editing a headline, switching looks and exporting four slides from a local video](docs/walkthrough.gif)
 
 Choose from **11 editable looks**. Download individual 1080 x 1350 PNGs or a ZIP with the caption and hashtags.
 
@@ -59,6 +61,8 @@ Make Instagram carousels from [paste YouTube link here].
 5. The editor opens in your browser for review, editing and download.
 
 ## Edit and download
+
+![Editing a headline, switching looks and exporting four slides from a local video](docs/walkthrough.gif)
 
 In the editor at http://127.0.0.1:4317 you can:
 
